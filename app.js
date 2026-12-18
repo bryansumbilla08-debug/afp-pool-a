@@ -12,5 +12,5 @@ window.editItem=id=>{const x=items.find(a=>a.id===id);if(!x)return;$('editId').v
 window.deleteItem=id=>{if(confirm('Delete this appointment?')){items=items.filter(x=>x.id!==id);persist()}};
 $('cancelEdit').onclick=()=>{form.reset();$('editId').value='';$('formTitle').textContent='Add appointment';$('saveBtn').textContent='Save appointment';$('cancelEdit').hidden=true};
 $('search').addEventListener('input',render);$('prevMonth').onclick=()=>{viewDate.setMonth(viewDate.getMonth()-1);renderCalendar()};$('nextMonth').onclick=()=>{viewDate.setMonth(viewDate.getMonth()+1);renderCalendar()};$('todayBtn').onclick=()=>{viewDate=new Date(new Date().getFullYear(),new Date().getMonth(),1);selectedDate=dateKey(new Date());renderCalendar();renderDayDetails()};
-$('backupBtn').onclick=()=>{const blob=new Blob([JSON.stringify(items,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='AFP-POOL-A-backup.json';a.click();URL.revokeObjectURL(a.href)};
+$('backupBtn').onclick=()=>{const blob=new Blob([JSON.stringify(items,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='SUMBILLA-POOL-backup.json';a.click();URL.revokeObjectURL(a.href)};
 render();if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});
