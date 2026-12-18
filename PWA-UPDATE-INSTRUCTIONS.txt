@@ -1,0 +1,10 @@
+AFP POOL A PWA UPDATE
+
+Upload these files to the ROOT of your existing GitHub repository:
+- manifest.webmanifest (replace existing)
+- icon-192.png (new)
+- icon-512.png (new)
+
+Keep index.html, app.js, style.css and sw.js in the repository root. Ensure index.html contains <link rel="manifest" href="manifest.webmanifest"> in its head. Existing app.js registers sw.js.
+
+After committing, wait for GitHub Pages to publish. On Android Chrome, open the site, reload it, wait a few seconds, then check menu > Install app. If Chrome still offers only Add to Home screen, the device/browser may offer only a shortcut for this site.
