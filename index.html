@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10243a"><link rel="manifest" href="manifest.webmanifest">
+<title>AFP POOL A</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span class="mark">A</span><div><h1>AFP POOL A</h1><p>Personal Appointment Manager</p></div></div><button id="backupBtn" class="secondary">Export backup</button></header>
+<main>
+<section class="summary">
+<div class="tile"><small>Total appointments</small><strong id="total">0</strong></div>
+<div class="tile"><small>Pending</small><strong id="pending">0</strong></div>
+<div class="tile"><small>Upcoming</small><strong id="upcoming">0</strong></div>
+</section>
+<section class="panel">
+<div class="section-head"><h2 id="formTitle">Add appointment</h2><span class="hint">Saved on this device/browser</span></div>
+<form id="appointmentForm">
+<input type="hidden" id="editId">
+<div class="fields">
+<label>Appointment title<input id="title" required maxlength="100" placeholder="e.g. Medical appointment"></label>
+<label>Purpose / details<input id="details" maxlength="250" placeholder="Optional details"></label>
+<label>Date<input id="date" type="date" required></label>
+<label>Time<input id="time" type="time" required></label>
+<label>Status<select id="status"><option>Pending</option><option>Confirmed</option><option>Completed</option><option>Cancelled</option></select></label>
+</div>
+<div class="actions"><button type="submit" id="saveBtn">Save appointment</button><button type="button" id="cancelEdit" class="secondary" hidden>Cancel edit</button></div>
+</form>
+</section>
+<section class="panel">
+<div class="section-head"><h2>Appointments</h2><input id="search" class="search" placeholder="Search appointments..."></div>
+<div class="table-wrap"><table><thead><tr><th>Title</th><th>Date</th><th>Time</th><th>Status</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="empty" class="empty">No appointments yet. Add your first appointment above.</p>
+</section>
+<p class="notice">Local storage only: records stay in this browser on this device. Export a backup regularly. Clearing browser data may erase records.</p>
+</main>
+<script src="app.js"></script>
+</body></html>
