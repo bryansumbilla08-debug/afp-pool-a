@@ -5,4 +5,4 @@ SUMBILLA POOL CALENDAR UPDATE
 3. Replace existing index.html, style.css, app.js, manifest.webmanifest and sw.js when prompted. Add icon-192.png and icon-512.png.
 4. Commit changes. Wait for GitHub Pages to publish.
 5. Existing appointments in this browser are preserved because the app keeps the same localStorage key: afp-pool-a-appointments-v1.
-6. Red dates indicate one or more appointments (cancelled appointments are excluded). Tap a date to view that day's appointments.
+6. EP POOL appointments are highlighted green; OFFICERS POOL appointments are highlighted navy blue. Calendar dates reflect the pool category; dates with both categories show both colors. Cancelled appointments are excluded from occupied-date highlighting. Tap a date to view that day's appointments.

@@ -8,16 +8,17 @@
 <form id="appointmentForm"><input type="hidden" id="editId"><div class="fields">
 <label>Appointment title<input id="title" required maxlength="100" placeholder="e.g. Medical appointment"></label>
 <label>Purpose / details<input id="details" maxlength="250" placeholder="Optional details"></label>
+<label>Pool category<select id="category" required><option value="EP POOL">EP POOL</option><option value="OFFICERS POOL">OFFICERS POOL</option></select></label>
 <label>Date<input id="date" type="date" required></label><label>Time<input id="time" type="time" required></label>
 <label>Status<select id="status"><option>Pending</option><option>Confirmed</option><option>Completed</option><option>Cancelled</option></select></label></div>
 <div class="actions"><button type="submit" id="saveBtn">Save appointment</button><button type="button" id="cancelEdit" class="secondary" hidden>Cancel edit</button></div></form></section>
 <section class="panel calendar-panel">
 <div class="section-head"><h2>Appointment calendar</h2><div class="month-controls"><button id="prevMonth" class="secondary" aria-label="Previous month">‹</button><strong id="monthLabel"></strong><button id="nextMonth" class="secondary" aria-label="Next month">›</button><button id="todayBtn" class="secondary">Today</button></div></div>
 <div class="calendar-grid" id="calendar"></div>
-<div class="legend"><span class="dot"></span><span>Red date = may appointment</span><span class="hint">Cancelled appointments are not counted as occupied.</span></div>
+<div class="legend"><span class="legend-chip ep-chip"></span><span>EP POOL</span><span class="legend-chip officers-chip"></span><span>OFFICERS POOL</span><span class="hint">Cancelled appointments are not counted as occupied.</span></div>
 <div id="dayDetails" class="day-details"><b>Select a date</b><p class="hint">Pindutin ang isang araw para makita ang appointments.</p></div>
 </section>
 <section class="panel"><div class="section-head"><h2>Appointments</h2><input id="search" class="search" placeholder="Search appointments..."></div>
-<div class="table-wrap"><table><thead><tr><th>Title</th><th>Date</th><th>Time</th><th>Status</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div><p id="empty" class="empty">No appointments yet. Add your first appointment above.</p></section>
+<div class="table-wrap"><table><thead><tr><th>Title</th><th>Pool</th><th>Date</th><th>Time</th><th>Status</th><th>Actions</th></tr></thead><tbody id="rows"></tbody></table></div><p id="empty" class="empty">No appointments yet. Add your first appointment above.</p></section>
 <p class="notice">Local storage only: records stay in this browser on this device. Export a backup regularly. Clearing browser data may erase records.</p>
 </main><script src="./app.js"></script></body></html>
