@@ -1,0 +1,8 @@
+AFP POOL A CALENDAR UPDATE
+
+1. In your GitHub repository, choose Add file > Upload files.
+2. Upload ALL files in this folder to repository ROOT (not inside a subfolder).
+3. Replace existing index.html, style.css, app.js, manifest.webmanifest and sw.js when prompted. Add icon-192.png and icon-512.png.
+4. Commit changes. Wait for GitHub Pages to publish.
+5. Existing appointments in this browser are preserved because the app keeps the same localStorage key: afp-pool-a-appointments-v1.
+6. Red dates indicate one or more appointments (cancelled appointments are excluded). Tap a date to view that day's appointments.
